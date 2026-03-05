@@ -1,4 +1,4 @@
-# Hi there, I'm Chloe! 👋
+ ✨ Hey, I'm Chloe! Welcome to my digital playground 🎨
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=38B2AC&center=true&vCenter=true&width=500&lines=Crafting+Digital+Experiences;UI%2FUX+%26+Front-End;React+%7C+React+Native;Mapbox+%7C+Twilio" alt="Typing SVG" />
