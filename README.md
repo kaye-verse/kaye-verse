@@ -11,7 +11,7 @@ I'm a front-end developer with a passion for crafting beautiful and intuitive us
 - 🎨 I specialize in UI/UX design and front-end development
 - 📱 I build cross-platform mobile apps with React Native
 - 🌐 I create responsive web apps with React and Next.js
-- 📫 How to reach me: torresypther@gmail.com
+- 📫 How to reach me: crmcit.malait.kayechloe@gmail.com
 
 ## 🛠️ Tech Stack
 
